@@ -1,0 +1,15 @@
+
+.ai-slider-container {
+    position: fixed;
+    top: 10%;
+    right: 0%;
+    border-top: 4px solid blue;
+    background-color: #fff;
+    box-shadow: 
+    0 10px 20px #5d19d226, /* Soft purple outer glow niche ki taraf */
+    0 4px 8px #3306811a;
+    width: 300px;
+    height: calc(100vh - 10%);
+    overflow-y: auto;
+    display: none;
+}

@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.auth-sec {
+    width: 94%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.auth-sec .auth-container {
+    position: relative;
+    
+    width: 35%;
+    height: auto;
+    min-height: 55vh;
+    background-color: #fff;
+    box-shadow:
+        0 10px 20px #5d19d226,
+        0 4px 8px #3306811a;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-sec .auth-container form {
+    width: 100%;
+    height: auto;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-sec .auth-container .auth-title {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-sec .auth-container .auth-title h1 {
+    font-size: 2rem;
+    color: #723EC3;
+}
+
+.auth-sec .auth-container .input-field {
+
+    width: 100%;
+    height: auto;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-sec .auth-container form .input-field input {
+    width: 80%;
+    height: 60px;
+    padding: 20px;
+    outline: none;
+    border: 2px solid #B331F1;
+    font-size: 1.1rem;
+    margin-top: 3%;
+
+}
+
+.auth-sec .auth-container form .input-field .error {
+    width: 80%;
+    margin: 0;
+    padding: 0;
+
+}
+
+.auth-container form .input-field .error p {
+    font-size: 0.9rem;
+}
+
+.auth-sec .auth-container button {
+    margin: auto 0;
+    width: 80%;
+    height: 55px;
+    outline: none;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 2px solid #723EC3;
+    background: linear-gradient(#723EC3, #B331F1);
+    color: #ffff;
+    font-size: 1.4rem;
+    cursor: pointer;
+
+}
+
+.auth-sec .auth-container .login-sign {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-sec .auth-container .login-sign p {
+    font-size: 1.1rem;
+}
+
+.auth-container .login-sign p span {
+    font-size: 1.6rem;
+    color: #723EC3;
+    cursor: pointer;
+}
+
+@media screen and (max-width:1280px) {
+    .auth-sec .auth-container {
+        width: 55%;
+    }
+    
+}
+@media screen and (max-width: 1024px) {
+    .auth-sec .auth-container {
+        width: 60%;
+    }
+}
+
+/* For Mobile Phones */
+@media screen and (max-width: 768px) {
+    .auth-sec {
+        width: 100%;
+        height: 100vh;
+    }
+
+    .auth-sec .auth-container {
+        width: 90%;
+        min-height: 60vh;
+    }
+  
+  .auth-sec .auth-container form {
+    min-height: 180px;
+  }
+    .auth-sec .auth-container .auth-title h1 {
+        font-size: 1.6rem;
+    }
+
+    .auth-sec .auth-container form .input-field input {
+        height: 50px;
+        font-size: 1rem;
+    }
+
+    .auth-sec .auth-container button {
+        height: 50px;
+        font-size: 1.2rem;
+    }
+
+    .auth-container .login-sign p span {
+        font-size: 1.3rem;
+    }
+}
+
+/* For Very Small Mobiles */
+@media screen and (max-width: 480px) {
+    .auth-sec .auth-container {
+        width: 95%;
+    }
+
+    .auth-sec .auth-container .auth-title h1 {
+        font-size: 1.3rem;
+    }
+
+    .auth-sec .auth-container .login-sign p,
+    .auth-container .login-sign p span {
+        font-size: 1rem;
+    }
+}

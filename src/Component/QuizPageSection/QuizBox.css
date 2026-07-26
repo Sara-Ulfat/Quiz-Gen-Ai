@@ -1,0 +1,341 @@
+.quiz-container {
+    width: 90%;
+    min-height: 85vh;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.quiz-container .wel-admin-premium {
+    width: 85%;
+    height: 120px;
+    margin-top: 5vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quiz-container .wel-admin-premium h1 {
+    font-size: 5rem;
+    background: linear-gradient(90deg, #333D6D, #723EC3, #B331F1);
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+}
+
+.quiz-container .select-level {
+    margin-top: 40px;
+    width: 75%;
+    border-radius: 10px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.quiz-container .select-level h1 {
+    /*font-size: 1.6rem;*/
+    font-weight: 500;
+        font-size: clamp(2rem, 5vw, 3rem); 
+
+
+}
+
+.select-level .level-list {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+
+.select-level .level-list div {
+    width: 28%;
+    height: 86%;
+    box-shadow:
+        0 10px 20px #5d19d226,
+        /* Soft purple outer glow niche ki taraf */
+        0 4px 8px #3306811a;
+    border: 2px solid #e8e8e8;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.select-level .level-list div.active-level {
+    background-color: #f1d4ff;
+}
+
+.select-level .level-list div p {
+    font-size: 2rem;
+    color: #723EC3;
+}
+
+.quiz-container .select-date {
+    margin-top: 20px;
+    width: 60%;
+    height: 90px;
+    box-shadow:
+        0 10px 20px #5d19d226,
+        0 4px 8px #3306811a;
+    border: none;
+    outline: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.quiz-container .select-date h5 {
+    font-size: 1.3rem;
+    font-weight: 500;
+
+}
+
+.quiz-container .select-date input {
+    width: 40%;
+    height: 60%;
+    outline: none;
+    padding: 20px;
+    font-size: 1.4rem;
+}
+
+.quiz-container .gen-question-box .gen-quiz {
+    min-width: 40%;
+    height: 60px;
+    background: linear-gradient(#723EC3, #B331F1);
+    padding: 18px;
+    box-shadow:
+        0 10px 20px #5d19d226,
+        /* Soft purple outer glow niche ki taraf */
+        0 4px 8px #3306811a;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.quiz-container .gen-quiz:hover {
+    background: #fff;
+    color: #723EC3;
+    border: 3px solid #723EC3;
+    cursor: pointer;
+
+}
+
+.quiz-container .gen-question-box {
+    margin-top: 3%;
+    width: 78%;
+    height: auto;
+    min-height: 200px;
+    margin-bottom: 8%;
+    box-shadow:
+        0 10px 20px #5d19d226,
+        /* Soft purple outer glow niche ki taraf */
+        0 4px 8px #3306811a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.gen-question-box .quiz-question {
+    width: 100%;
+    min-height: 90%;
+}
+
+.gen-question-box h3 {
+    font-size: 1.9rem;
+    margin-left: 10px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.gen-question-box h3 span {
+    color: #723EC3;
+    font-weight: 600;
+}
+
+.gen-question-box .question {
+    width: 70%;
+    padding: 18px;
+    margin-top: 3%;
+    box-shadow:
+        0 1px 10px #5d19d226,
+        /* Soft purple outer glow niche ki taraf */
+        0 4px 8px #3306811a;
+    margin-left: 10px;
+
+
+}
+
+.gen-question-box .question p {
+    color: #000;
+    font-size: 1.2rem;
+    line-height: 1.3;
+    font-weight: 400;
+}
+
+.gen-question-box ul {
+    width: 80%;
+    margin-left: 10px;
+
+}
+
+.gen-question-box ul li {
+   
+    margin-top: 2%;
+    padding: 1.5%;
+    list-style: none;
+    font-size: 1.1rem;
+    display: flex;
+    cursor: pointer;
+}
+
+.gen-question-box ul li p {
+    font-size: 1.9rem;
+    margin-right: 10px;
+    color: #723EC3;
+}
+
+.quiz-container .quiz-btn {
+    width: 92%;
+    height: 100px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.quiz-btn button {
+    width: 20%;
+    height: 50%;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+    font-size: 1.2rem;
+    margin-left: 10px;
+    background: linear-gradient(#723EC3, #B331F1);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.quiz-btn button:hover {
+    background: #fff;
+    color: #723EC3;
+    border: 3px solid #B331F1;
+}
+
+.quiz-btn button:hover.next {
+    color: #B331F1;
+}
+
+@media screen and (max-width:540px) {
+    .quiz-container .wel-admin-premium {
+        width: 90%;
+        margin-top: 0px;
+
+    }
+
+    .quiz-container .wel-admin-premium h1 {
+        font-size: 1.8rem !important;
+    }
+
+    .quiz-container .quiz-btn button {
+        height: 50% !important;
+        width: 35% !important;
+        font-size: 0.9rem !important;
+    }
+
+    .select-level .level-list div p {
+
+        font-size: 0.8rem;
+    }
+
+    .quiz-container .select-level {
+        height: 150px;
+    }
+
+    .gen-question-box h3 {
+        font-size: 1.3rem;
+    }
+
+    .gen-question-box ul li p {
+        font-size: 1.3rem !important;
+    }
+
+    .gen-question-box ul li {
+        font-size: 0.9rem !important;
+
+    }
+
+    .gen-question-box .question p {
+        font-size: 1rem;
+    }
+
+}
+
+@media screen and (max-width:1024px) {
+    .quiz-container .quiz-btn button {
+        width: 30%;
+        height: 70%;
+
+    }
+
+    .quiz-container {
+        width: 100%;
+    }
+    .quiz-container .wel-admin-premium {
+        width: 90%;
+    }
+  .quiz-container .wel-admin-premium h1 {
+    font-size: 3.3rem;
+  }
+    .quiz-container .gen-question-box .quiz-question .question {
+        width: 94%;
+    }
+
+    .gen-question-box ul {
+        width: 94%;
+    }
+    .gen-question-box ul li  {
+            font-size: 1.4rem ;
+        }
+  
+
+}
+
+@media screen and (max-width:1280px) {
+    .quiz-container .wel-admin-premium {
+        width: 90%;
+    }
+       .quiz-container .select-level {
+        width: 90%;
+       }
+
+       .quiz-container .select-date{
+        width: 90%;
+       }
+
+       .quiz-container .gen-question-box {
+        width: 95%;
+       }
+       .quiz-container .wel-admin-premium h1 {
+        font-size: 3.2rem;
+       }
+
+}
